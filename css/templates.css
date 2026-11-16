@@ -41,3 +41,42 @@
   padding:var(--s-3);
   z-index:50
 }
+
+/* Textos y espacios propios de cada página */
+.intro-lead {
+  font-size: 1.35rem;
+}
+.intro-note {
+  font-size: 1.35rem;
+  color: #8a8a90;
+}
+.about-statement {
+  font-size: clamp(1.75rem, 4vw, 3.25rem);
+  margin-top: var(--s-6);
+  max-width: 22ch;
+}
+.about-copy {
+  font-size: 1.25rem;
+}
+.work-title {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+}
+.steps-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.contact-heading {
+  font-size: clamp(3.5rem, 15vw, 13rem);
+  text-align: center;
+}
+.contact-form {
+  margin-top: var(--s-6);
+}
+.contact-subtitle {
+  font-size: 2rem;
+  letter-spacing: -.04em;
+}
+.form-status {
+  margin-top: 1rem;
+}
