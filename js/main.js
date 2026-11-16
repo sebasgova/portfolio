@@ -142,6 +142,9 @@ function activarFormulario() {
     document.getElementById('form-status').innerHTML =
       '<p class="form-ok" role="status">Listo. Se abrió tu correo con el mensaje; envíalo para que lo reciba GOVA.</p>';
     formulario.reset();
+    campos.forEach(function (campo) {
+      campo.removeAttribute('aria-invalid');
+    });
   });
 }
 

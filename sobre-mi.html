@@ -103,12 +103,12 @@
               Cuéntame tu proyecto
             </h2>
             <div class="field">
-              <label class="label" for="name">Nombre*</label><input class="input" id="name" name="name" autocomplete="name" required>
+              <label class="label" for="name">Nombre*</label><input class="input" id="name" name="name" aria-describedby="e-name" autocomplete="name" required>
               <p class="error" id="e-name">
               </p>
             </div>
             <div class="field">
-              <label class="label" for="email">Correo*</label><input class="input" id="email" name="email" type="email" autocomplete="email" placeholder="nombre@dominio.com" required>
+              <label class="label" for="email">Correo*</label><input class="input" id="email" name="email" aria-describedby="e-email" type="email" autocomplete="email" placeholder="nombre@dominio.com" required>
               <p class="error" id="e-email">
               </p>
             </div>
@@ -116,7 +116,7 @@
               <label class="label" for="type">Tipo de proyecto</label><select class="input" id="type" name="type"><option>Edición de video</option><option>Motion graphics</option><option>Color y acabado</option></select>
             </div>
             <div class="field">
-              <label class="label" for="message">Mensaje*</label><textarea class="input" id="message" name="message" rows="3" required></textarea>
+              <label class="label" for="message">Mensaje*</label><textarea class="input" id="message" name="message" aria-describedby="e-message" rows="3" required></textarea>
               <p class="error" id="e-message">
               </p>
             </div>
