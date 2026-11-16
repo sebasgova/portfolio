@@ -18,9 +18,9 @@
           </p>
         </header>
         <div class="filters" role="group" aria-label="Filtrar proyectos">
-          <button type="button" class="link" data-filter="todos" aria-pressed="true">Todos</button><button type="button" class="link" data-filter="clip" aria-pressed="false">Fragmentos</button><button type="button" class="link" data-filter="video" aria-pressed="false">Videos completos</button>
+          <button type="button" class="link" aria-controls="lista-proyectos" data-filter="todos" aria-pressed="true">Todos</button><button type="button" class="link" aria-controls="lista-proyectos" data-filter="clip" aria-pressed="false">Fragmentos</button><button type="button" class="link" aria-controls="lista-proyectos" data-filter="video" aria-pressed="false">Videos completos</button>
         </div>
-        <div class="grid-2">
+        <div class="grid-2" id="lista-proyectos" aria-live="polite">
           <article data-type="clip">
             <div class="project">
               <video class="project__media" src="assets/video/Bluetunnel.mp4" autoplay loop muted playsinline preload="metadata" aria-label="Fragmento editado para Bluetunnel"></video>
