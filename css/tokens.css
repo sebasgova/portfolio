@@ -1,0 +1,13 @@
+/* Design tokens GOVA */
+:root{
+  --c-primary:#C8403F; --c-primary-dark:#A83231; --c-primary-glass:#E4605E; --c-primary-tint:#FBE4E3;
+  --c-ice:#CAD6E4; --c-graphite:#2A2F3A;
+  --c-ink:#14171C; --c-slate:#4A5160; --c-line:#CFCFD3; --c-mist:#F4F4F4; --c-white:#fff;
+  --c-ok:#1F8A5B; --c-warn:#B7791F; --c-error:#B42318; --c-info:#2563A8;
+  --f-display:'Inter Tight','Inter',system-ui,sans-serif; --f-body:'Inter Tight','Inter',system-ui,sans-serif;
+  --t-display:clamp(2.5rem,7vw,6rem); --t-h2:clamp(1.75rem,3.5vw,2.5rem); --t-h3:1.375rem; --t-body:1.125rem; --t-small:.875rem;
+  --s-1:.25rem; --s-2:.5rem; --s-3:.75rem; --s-4:1rem; --s-5:1.5rem; --s-6:2rem; --s-7:3rem; --s-8:4rem; --s-9:6rem;
+  --r-sm:.5rem; --r-md:.75rem; --r-pill:999px; --shadow:0 18px 40px -22px rgba(20,23,28,.35);
+
+  --grad-text:linear-gradient(90deg,#1a1a1a 0%,#6b6b70 50%,#A9A9AE 100%); --grad-ghost:linear-gradient(180deg,#D9D9DC 10%,rgba(244,244,244,0) 95%);
+}

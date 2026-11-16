@@ -1,0 +1,7 @@
+# Archivos temporales del editor y del sistema
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+__pycache__/
