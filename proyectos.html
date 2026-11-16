@@ -1,20 +1,93 @@
-<!doctype html><html lang="es"><head><title>Proyectos — GOVA</title>
-<meta name="description" content="Proyectos de edición de video de GOVA para creadores de YouTube."><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/png" href="assets/img/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<link rel="stylesheet" href="css/tokens.css"><link rel="stylesheet" href="css/atoms.css"><link rel="stylesheet" href="css/molecules.css"><link rel="stylesheet" href="css/organisms.css"><link rel="stylesheet" href="css/templates.css"></head>
-<body data-page="proyectos.html"><a class="skip sr" href="#main">Saltar al contenido</a><div id="site-header"></div>
-<main id="main"><div class="wrap"><header class="page-head"><h1 class="ghost">Proyectos</h1><p>Algunos clips en loop y videos completos que he editado para canales de YouTube.</p></header>
-<div class="filters" role="group" aria-label="Filtrar proyectos"><button class="link" data-filter="todos" aria-pressed="true">Todos</button><button class="link" data-filter="clip" aria-pressed="false">Fragmentos</button><button class="link" data-filter="video" aria-pressed="false">Videos completos</button></div>
-<div class="grid-2">
-<article data-type="clip"><div class="project"><video class="project__media" src="assets/video/Bluetunnel.mp4" autoplay loop muted playsinline preload="metadata" aria-label="Fragmento editado para Bluetunnel"></video><div class="project__cap">Bluetunnel<span>Fragmento</span></div></div></article>
-<article data-type="clip"><div class="project"><video class="project__media" src="assets/video/Jake.mp4" autoplay loop muted playsinline preload="metadata" aria-label="Fragmento editado para Jakematte"></video><div class="project__cap">Jakematte<span>Fragmento</span></div></div></article>
-<article data-type="clip"><div class="project"><video class="project__media" src="assets/video/Willy.mp4" autoplay loop muted playsinline preload="metadata" aria-label="Fragmento editado para Willyrex Minecraft"></video><div class="project__cap">Willyrex Minecraft<span>Fragmento</span></div></div></article>
-<article data-type="clip"><div class="project"><video class="project__media" src="assets/video/Guille2.mp4" autoplay loop muted playsinline preload="metadata" aria-label="Fragmento editado para Ceci"></video><div class="project__cap">Ceci<span>Fragmento</span></div></div></article>
-<article data-type="video"><a class="project" href="https://www.youtube.com/watch?v=qIvFjUP5778" target="_blank" rel="noreferrer"><img class="project__media" loading="lazy" src="https://img.youtube.com/vi/qIvFjUP5778/hqdefault.jpg" alt="Miniatura del video de Guille Fernández"><div class="project__cap">Guille Fernández<span>Video en YouTube</span></div></a></article>
-<article data-type="video"><a class="project" href="https://www.youtube.com/watch?v=KTnZcoXukt8" target="_blank" rel="noreferrer"><img class="project__media" loading="lazy" src="https://img.youtube.com/vi/KTnZcoXukt8/hqdefault.jpg" alt="Miniatura del video de El Muñe"><div class="project__cap">El Muñe<span>Video en YouTube</span></div></a></article>
-<article data-type="video"><a class="project" href="https://www.youtube.com/watch?v=BmT7TrH-Gyc" target="_blank" rel="noreferrer"><img class="project__media" loading="lazy" src="https://img.youtube.com/vi/BmT7TrH-Gyc/hqdefault.jpg" alt="Miniatura del video de Ceci"><div class="project__cap">Ceci<span>Video en YouTube</span></div></a></article>
-<article data-type="video"><a class="project" href="https://www.youtube.com/watch?v=OIfNwDWkqMQ&t=31s" target="_blank" rel="noreferrer"><img class="project__media" loading="lazy" src="https://img.youtube.com/vi/OIfNwDWkqMQ/hqdefault.jpg" alt="Miniatura del video de Willyrex Minecraft"><div class="project__cap">Willyrex Minecraft<span>Video en YouTube</span></div></a></article></div></div>
-<div id="site-cta"></div></main><div id="site-footer"></div><script src="js/main.js"></script></body></html>
+<!doctype html>
+<html lang="es">
+  <head>
+    <title>Proyectos — GOVA</title><meta name="description" content="Proyectos de edición de video de GOVA para creadores de YouTube."><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" type="image/png" href="assets/img/favicon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet"><link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"><link rel="stylesheet" href="css/tokens.css"><link rel="stylesheet" href="css/atoms.css"><link rel="stylesheet" href="css/molecules.css"><link rel="stylesheet" href="css/organisms.css"><link rel="stylesheet" href="css/templates.css">
+  </head>
+  <body data-page="proyectos.html">
+    <a class="skip sr" href="#main">Saltar al contenido</a>
+    <div id="site-header">
+    </div>
+    <main id="main">
+      <div class="wrap">
+        <header class="page-head">
+          <h1 class="ghost">
+            Proyectos
+          </h1>
+          <p>
+            Algunos clips en loop y videos completos que he editado para canales de YouTube.
+          </p>
+        </header>
+        <div class="filters" role="group" aria-label="Filtrar proyectos">
+          <button type="button" class="link" data-filter="todos" aria-pressed="true">Todos</button><button type="button" class="link" data-filter="clip" aria-pressed="false">Fragmentos</button><button type="button" class="link" data-filter="video" aria-pressed="false">Videos completos</button>
+        </div>
+        <div class="grid-2">
+          <article data-type="clip">
+            <div class="project">
+              <video class="project__media" src="assets/video/Bluetunnel.mp4" autoplay loop muted playsinline preload="metadata" aria-label="Fragmento editado para Bluetunnel"></video>
+              <div class="project__cap">
+                Bluetunnel<span>Fragmento</span>
+              </div>
+            </div>
+          </article>
+          <article data-type="clip">
+            <div class="project">
+              <video class="project__media" src="assets/video/Jake.mp4" autoplay loop muted playsinline preload="metadata" aria-label="Fragmento editado para Jakematte"></video>
+              <div class="project__cap">
+                Jakematte<span>Fragmento</span>
+              </div>
+            </div>
+          </article>
+          <article data-type="clip">
+            <div class="project">
+              <video class="project__media" src="assets/video/Willy.mp4" autoplay loop muted playsinline preload="metadata" aria-label="Fragmento editado para Willyrex Minecraft"></video>
+              <div class="project__cap">
+                Willyrex Minecraft<span>Fragmento</span>
+              </div>
+            </div>
+          </article>
+          <article data-type="clip">
+            <div class="project">
+              <video class="project__media" src="assets/video/Guille2.mp4" autoplay loop muted playsinline preload="metadata" aria-label="Fragmento editado para Ceci"></video>
+              <div class="project__cap">
+                Ceci<span>Fragmento</span>
+              </div>
+            </div>
+          </article>
+          <article data-type="video">
+            <a class="project" href="https://www.youtube.com/watch?v=qIvFjUP5778" target="_blank" rel="noopener noreferrer"><img class="project__media" loading="lazy" src="https://img.youtube.com/vi/qIvFjUP5778/hqdefault.jpg" alt="Miniatura del video de Guille Fernández">
+            <div class="project__cap">
+              Guille Fernández<span>Video en YouTube</span>
+            </div>
+            </a>
+          </article>
+          <article data-type="video">
+            <a class="project" href="https://www.youtube.com/watch?v=KTnZcoXukt8" target="_blank" rel="noopener noreferrer"><img class="project__media" loading="lazy" src="https://img.youtube.com/vi/KTnZcoXukt8/hqdefault.jpg" alt="Miniatura del video de El Muñe">
+            <div class="project__cap">
+              El Muñe<span>Video en YouTube</span>
+            </div>
+            </a>
+          </article>
+          <article data-type="video">
+            <a class="project" href="https://www.youtube.com/watch?v=BmT7TrH-Gyc" target="_blank" rel="noopener noreferrer"><img class="project__media" loading="lazy" src="https://img.youtube.com/vi/BmT7TrH-Gyc/hqdefault.jpg" alt="Miniatura del video de Ceci">
+            <div class="project__cap">
+              Ceci<span>Video en YouTube</span>
+            </div>
+            </a>
+          </article>
+          <article data-type="video">
+            <a class="project" href="https://www.youtube.com/watch?v=OIfNwDWkqMQ&t=31s" target="_blank" rel="noopener noreferrer"><img class="project__media" loading="lazy" src="https://img.youtube.com/vi/OIfNwDWkqMQ/hqdefault.jpg" alt="Miniatura del video de Willyrex Minecraft">
+            <div class="project__cap">
+              Willyrex Minecraft<span>Video en YouTube</span>
+            </div>
+            </a>
+          </article>
+        </div>
+      </div>
+      <div id="site-cta">
+      </div>
+    </main>
+    <div id="site-footer">
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>
