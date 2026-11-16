@@ -49,11 +49,7 @@ function cargarElementosComunes() {
       <p class="ghost ghost--footer" aria-hidden="true">SEBASGOVA</p>
       <div class="site-footer__row">
         <span>© ${new Date().getFullYear()} GOVA. Hecho a mano, también el código.</span>
-        <span>
-          <a href="mailto:${correo}">Email</a>
-          <a href="https://www.instagram.com/sebasgovaa/" target="_blank" rel="noreferrer">Instagram</a>
-          <a href="https://x.com/sebasgovaa" target="_blank" rel="noreferrer">X</a>
-        </span>
+        <span><a href="mailto:${correo}">Email</a><a href="https://www.instagram.com/sebasgovaa/" target="_blank" rel="noreferrer">Instagram</a><a href="https://x.com/sebasgovaa" target="_blank" rel="noreferrer">X</a></span>
       </div>
     </footer>
   `);
